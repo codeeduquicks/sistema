@@ -1,4 +1,4 @@
-# The gtk-rs.org site
+# sistema
 
 The site is hosted on [GitHub Pages](https://pages.github.com/) powered by
 [Jekyll](https://jekyllrb.com/).
